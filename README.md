@@ -70,7 +70,7 @@ Four public projects built around practical logistics and reporting problems. Ea
 <td width="50%" valign="top">
 <a href="https://github.com/Parijat9/data-migration-testing-project"><img src="assets/transfer.png" alt="Data transfer check results in a dark console-style report" width="100%"></a>
 <h3>Data Transfer Checks</h3>
-<p>Check source and destination files before reporting. Flag missing records, duplicates and differences in totals.</p>
+<p>Compare source and destination row counts before reporting. Flag blank customer IDs, duplicate order IDs and unexpected values in the destination file.</p>
 <a href="https://github.com/Parijat9/data-migration-testing-project">Data transfer code</a> · <a href="https://parijat9.github.io/reports/transfer.html">Data transfer report</a>
 </td>
 </tr>
