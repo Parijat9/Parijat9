@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://parijat9.github.io/"><img src="assets/icons/portfolio.svg" width="140" height="50" alt="Portfolio"></a>
-  <a href="https://parijat9.github.io/assets/parijat-anand-resume.pdf"><img src="assets/icons/resume.svg" width="138" height="50" alt="Résumé"></a>
+  <a href="https://parijat9.github.io/assets/parijat-anand-resume.pdf"><img src="assets/icons/resume.svg" width="138" height="50" alt="View résumé (PDF)"></a>
   <a href="https://www.linkedin.com/in/parijat-anand-25123418b"><img src="assets/icons/linkedin.svg" width="140" height="50" alt="LinkedIn"></a>
   <a href="mailto:parijat.anand123@gmail.com"><img src="assets/icons/email.svg" width="116" height="50" alt="Email"></a>
 </p>
